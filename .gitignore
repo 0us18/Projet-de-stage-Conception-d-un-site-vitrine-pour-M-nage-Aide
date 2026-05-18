@@ -1,0 +1,13 @@
+*.docx
+*.pptx
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local
+api/config.local.php
+~$*
+*.tmp
+.vscode/
+.idea/
